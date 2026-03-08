@@ -1,0 +1,7 @@
+{
+  "name": "X dev - Quatro Barras",
+  "description": "Um site gastronômico premium inspirado no Madero, adaptado para a região de Quatro Barras, oferecendo os melhores hambúrgueres artesanais com um toque gourmet.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
